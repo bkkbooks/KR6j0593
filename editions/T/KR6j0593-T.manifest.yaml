@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0593/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0593/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 勝幢臂印陀羅尼經
+  identifiers:
+    krp: KR6j0593
+    cbeta: T21n1363
+    cbeta_old_id: T21n1363
+    authorityid: CA0002994
+    json_key: T1363
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1363.xml
+    old_id: T21n1363
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0593_000-T.yaml, hash: 'sha256:99d37a6604a63cdf173bba248b7c28fa6469ed84ca38f6e3a59c7fee959da452'}
+  - {seq: 1, filename: KR6j0593_001-T.yaml, hash: 'sha256:972f3d8f092f607784ba0b9868bee36131de0e7ca451fe0b2af62aee099cf2f3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0593_000-T.markers.yaml, hash: 'sha256:cd6f90ba913a7a2a0bbd647480854d63cb90f058d1bbaf54ced9ea21a788eb47'}
+  - {seq: 1, role: markers, filename: assets/KR6j0593_001-T.markers.yaml, hash: 'sha256:8e5a903916d1c71e9fa03a927ef2f6c7c4c05d346785fb336d89e7e1141f15c5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0593_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 731
+  label: 勝幢臂印陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:71cf1debf9db8df0c303e326bece4f8cecb5286cc5ceceadbd915cd447b80e32

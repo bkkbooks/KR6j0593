@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0593/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 勝幢臂印陀羅尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1363.xml
+    old_id: T21n1363
+hash: sha256:99d37a6604a63cdf173bba248b7c28fa6469ed84ca38f6e3a59c7fee959da452
