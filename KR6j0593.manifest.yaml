@@ -31,9 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0593_000.yaml, hash: 'sha256:99d37a6604a63cdf173bba248b7c28fa6469ed84ca38f6e3a59c7fee959da452'}
-  - {seq: 1, filename: KR6j0593_001.yaml, hash: 'sha256:37021e754e76c2add2cf8b5fc656eef05d9144c3e6f55130e503fcad0501986e'}
+  - {seq: 1, filename: KR6j0593_001.yaml, hash: 'sha256:972f3d8f092f607784ba0b9868bee36131de0e7ca451fe0b2af62aee099cf2f3'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0593_001.markers.yaml, hash: 'sha256:80f36f09aa223141693ae5fb59c9ba54f6bbb8ccb88fb52608ab348e505aaf68'}
+  - {seq: 0, role: markers, filename: assets/KR6j0593_000.markers.yaml, hash: 'sha256:033fc03bf63239cbad94704e445b7ce2c3a6a2e5fa8731ac36045c9627d64e45'}
+  - {seq: 1, role: markers, filename: assets/KR6j0593_001.markers.yaml, hash: 'sha256:910d40e378a3a2caf2ce748972aefd8e5b25d9f4ac34aa7e2b2a4acf30530d73'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,7 +46,4 @@ table_of_contents:
   label: 勝幢臂印陀羅尼經
   type: juan
   level: 1
-hash: sha256:2a932ed85eaf82338fbf7c943b18799fbc46c4a47e37c0e72abdb29df4002a7a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e1480d3fd5c35cbba904b95f287a38b700fbe3e3e3570d1d2eacbbc7067dd26a
